@@ -1,0 +1,12 @@
+{
+  "emitters": [
+    "dungeonsdelight:living_fire",
+    "dungeonsdelight:living_campfire[lit=true]"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#1aad09",
+    "radius": 4.5,
+    "intensity": 1.0
+  }
+}

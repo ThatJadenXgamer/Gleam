@@ -1,0 +1,11 @@
+{
+  "emitters": [
+    "dungeonsdelight:stained_lantern"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#1aad09",
+    "radius": 7.5,
+    "intensity": 0.5
+  }
+}

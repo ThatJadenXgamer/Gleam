@@ -1,0 +1,11 @@
+{
+  "emitters": [
+    "dungeonsdelight:dungeon_stove[lit=true]"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#1aad09",
+    "radius": 4.5,
+    "intensity": 1.2
+  }
+}

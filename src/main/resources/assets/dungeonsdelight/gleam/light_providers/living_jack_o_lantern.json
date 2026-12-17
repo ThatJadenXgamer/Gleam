@@ -1,0 +1,11 @@
+{
+  "emitters": [
+    "dungeonsdelight:living_jack_o_lantern"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#1aad09",
+    "radius": 8.0,
+    "intensity": 1.2
+  }
+}

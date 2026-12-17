@@ -1,0 +1,12 @@
+{
+  "emitters": [
+    "dungeonsdelight:living_torch",
+    "dungeonsdelight:wall_living_torch"
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#1aad09",
+    "radius": 8.0,
+    "intensity": 1.0
+  }
+}

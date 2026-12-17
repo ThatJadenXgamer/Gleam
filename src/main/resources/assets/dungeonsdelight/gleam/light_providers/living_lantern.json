@@ -1,0 +1,11 @@
+{
+  "emitters": [
+    "dungeonsdelight:living_lantern",
+  ],
+  "light_properties": {
+    "encoding": "hex",
+    "hex": "#1aad09",
+    "radius": 4.5,
+    "intensity": 0.8
+  }
+}
